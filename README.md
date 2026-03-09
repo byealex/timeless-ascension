@@ -9,7 +9,7 @@
 ---
 
 ## 🌐 **Play the Game**
-[Click here to play the game!](https://ealex85.github.io/CCL1/)
+[Click here to play the game!](https://byealex.github.io/timeless-ascension/)
 
 ---
 
